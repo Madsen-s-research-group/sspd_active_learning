@@ -1,0 +1,11 @@
+{
+    "remote_machine": "cpu_cluster",
+    "partition": "normal",
+    "savepath": "/path/to/remote/workdir/evaluator/",
+    "conda_env": "remote_handler_paper",
+    "conda_source": "~/packages/miniconda3",
+    "n_processors": 1,
+    "slurm_header_add": "",
+    "jobfile_name": "run_slurm.sh",
+    "template": "cpu_cluster.sh.j2"
+}

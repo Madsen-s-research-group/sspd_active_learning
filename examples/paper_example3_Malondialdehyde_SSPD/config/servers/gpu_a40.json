@@ -1,0 +1,8 @@
+{
+    "remote_machine": "gpu_cluster",
+    "partition": "GPU-a40",
+    "savepath": "/path/to/remote/workdir",
+    "conda_source": "~/packages/miniconda3",
+    "conda_env": "remote_handler_paper",
+    "template": "gpu_cluster.sh.j2"
+}

@@ -1,0 +1,17 @@
+lora: True
+lora_rank: 4
+lora_alpha: 1.0
+energy_weight: 1.0 
+forces_weight: 5.0 
+E0s: "estimated"
+lr: 0.005
+weight_decay: 0.0
+ema: yes
+ema_decay: 0.995
+amsgrad: yes
+clip_grad: 10.0
+batch_size: 16
+max_num_epochs: 50
+default_dtype: float32
+pair_repulsion: yes
+device: cuda

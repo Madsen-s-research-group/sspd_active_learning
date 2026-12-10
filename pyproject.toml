@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sspd-active-learning"
+version = "0.1.0"
+description = "Interface between SSPD stochastic saddle point dynamics sampling and remote_handler for active learning on HPC resources"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "ase",
+    "numpy",
+    "remote_handler",
+]
+
+[project.optional-dependencies]
+# Cluster-side payload backends. These run on the remote machine (not imported
+# by the library itself); install only the one your HPC resources need.
+# torch_SSPD, SSPD, and torch_sim are local/private packages — install them
+# into the target environment directly rather than relying on PyPI.
+torchsim = [
+    "torch_sim",
+    "torch_SSPD",
+    "h5py",
+]
+legacy = [
+    "SSPD",
+    "jax",
+    "h5py",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sspd_al = ["run/scripts/*.py"]
