@@ -6,7 +6,8 @@ stage of an active learning (AL) loop running on remote HPC resources.
 
 This package does not implement SSPD. It drives SSPD (via the `torch_SSPD` or
 legacy `SSPD` packages) on a remote machine and hands the sampled structures
-back to the rest of the AL loop (evaluation, training).
+back to the rest of the AL loop (evaluation, training). The corresponding package implementing SSPD
+can be found [`here`](https://github.com/Madsen-s-research-group/stochastic-saddle-point-dynamics/tree/remote_handler_paper).
 
 ## What it does
 
