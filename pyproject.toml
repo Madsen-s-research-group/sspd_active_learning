@@ -4,6 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sspd-active-learning"
+authors = [
+    { name = "Michael Ketter" },
+    { name = "Sandro Wieser" },
+]
 version = "0.1.0"
 description = "Interface between SSPD stochastic saddle point dynamics sampling and remote_handler for active learning on HPC resources"
 readme = "README.md"
@@ -12,7 +16,7 @@ license = { text = "MIT" }
 dependencies = [
     "ase",
     "numpy",
-    "remote_handler",
+    "remote_handler @ git+https://github.com/Madsen-s-research-group/remote_handler.git",
 ]
 
 [project.optional-dependencies]
@@ -36,3 +40,4 @@ where = ["src"]
 
 [tool.setuptools.package-data]
 sspd_al = ["run/scripts/*.py"]
+
