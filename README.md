@@ -1,7 +1,7 @@
 # SSPD Active Learning
 
 An interface between **stochastic saddle point dynamics (SSPD)** sampling and
-[`remote_handler`](https://gitlab.com) that lets SSPD be used as the sampling
+[`remote_handler`](https://github.com/Madsen-s-research-group/remote_handler) that lets SSPD be used as the sampling
 stage of an active learning (AL) loop running on remote HPC resources.
 
 This package does not implement SSPD. It drives SSPD (via the `torch_SSPD` or
